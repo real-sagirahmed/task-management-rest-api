@@ -329,14 +329,22 @@ The test suite in `tests/TaskManagement.Tests` verifies:
 
 ---
 
-## 12. Documentation & Roadmap
+## 12. Screenshots
+
+### Swagger UI Overview
+
+![Swagger UI Overview](docs/screenshots/swagger-overview.png)
+
+---
+
+## 13. Documentation & Roadmap
 
 * Full V1.0 specification & Phase 0 addendum: [docs/TaskDocumentation.md](docs/TaskDocumentation.md)
 * Architecture & Phased Roadmap: [docs/TaskRoadmap.md](docs/TaskRoadmap.md)
 
 ---
 
-## 13. Future Enhancements (Version 2.0)
+## 14. Future Enhancements (Version 2.0)
 
 * Email verification & password reset workflows
 * Task comments, file attachments, and label tagging
@@ -346,6 +354,6 @@ The test suite in `tests/TaskManagement.Tests` verifies:
 
 ---
 
-## 14. License
+## 15. License
 
 This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
